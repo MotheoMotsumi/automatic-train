@@ -25,7 +25,10 @@ SECRET_KEY = "django-insecure-8r0v#!ww88*e6v)128fogns22wzt^=o+kuzk429i1n7yu$rkjr
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["localhost"]
+CSRF_TRUSTED_ORIGIONS = [
+    "http//localhost:8000",
+]
 
 
 # Application definition
@@ -37,6 +40,7 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+    
 
     'user',
     'customer',

@@ -1,3 +1,6 @@
-from django.shortcuts import render
+# customer/views.py - FIX THIS FILE!
+from django.http import HttpResponse
 
-# Create your views here.
+def customer_list(request):
+    # For now, just return a simple response to confirm the path works
+    return HttpResponse("Customer List View is working!")
